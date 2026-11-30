@@ -141,6 +141,22 @@ Priority: optional
 Description: Plexus Common Utilities Library
  Shared utility library providing common functionality for Plexus projects including utilities, containers, and geometry helpers.
 
+Package: plexus-common
+Version: 1.0.20261130
+Architecture: amd64
+Maintainer: developer@plexus.ai
+Installed-Size: 25418
+Depends: libboost-all-dev (>= 1.80), libeigen3-dev (>= 3.4), libprotobuf-dev (>= 3.12), libyaml-cpp-dev (>= 0.8), libgoogle-glog-dev (>= 0.6), libcgal-dev (>= 5.4), libpcl-dev (>= 1.12), libopenscenegraph-dev (>= 3.6), plexus-msgs-cpp, plexus-third-parties-magic-enum, plexus-third-parties-tomlplusplus, plexus-third-parties-vsg
+Filename: ./plexus-common_1.0.20261130_amd64.deb
+Size: 6251020
+MD5sum: e6126482eb9c7221a0f762530725e08b
+SHA1: 4c1022d140281afa160088fde8d7ecd8c86d1dc5
+SHA256: 694321ca5f850af9083f2569aa2823b5c73145a9afc9820641230b5e131c3cba
+Section: libs
+Priority: optional
+Description: Plexus Common Utilities Library
+ Shared utility library providing common functionality for Plexus projects including utilities, containers, and geometry helpers.
+
 Package: plexus-msgs
 Version: 1.0.20250730
 Architecture: amd64
