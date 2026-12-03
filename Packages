@@ -84,10 +84,10 @@ Maintainer: developer@plexus.ai
 Installed-Size: 42
 Depends: cmake (>= 3.22)
 Filename: ./plexus-cmake-utils_1.0.20261130_amd64.deb
-Size: 4712
-MD5sum: b19f1ce85caa434b2dfa4a60bb2cc990
-SHA1: 8d24abbe4bfa71a73fdf140aab4392412b7b70cc
-SHA256: d5192dbe8de2a9507db77c4bcb00f1b0a492051bbf5b1b66e2f4ff843a28dfed
+Size: 4662
+MD5sum: bc42809abb8debe9711407fa2bc3c653
+SHA1: 7873e47f3ba9f6a871e0f31d5a7dad148c42e4b3
+SHA256: dd7ea31b2c158f7e777cd97463c4774f802fb7e183972c52ab7c121a39f23a98
 Section: devel
 Priority: optional
 Description: Plexus CMake utilities
