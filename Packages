@@ -361,10 +361,10 @@ Maintainer: developer@plexus.ai
 Installed-Size: 5707
 Depends: libcurl4-openssl-dev, libssl-dev
 Filename: ./plexus-third-parties-alibaba-oss_0.2.0_amd64.deb
-Size: 1380628
-MD5sum: ace93c0eca400c99169c1c204160e86b
-SHA1: 0abe6297fe3521584b9902026a4a83f8aca6aa57
-SHA256: 6d28973523a9bf29d5091415644ef8e5ebebb0a0afdc17df0bcbf82ff832ea61
+Size: 1380630
+MD5sum: 455dae6b20e028db155268dde9b740c2
+SHA1: d25f6965cff5416c3aa4f8bca557b53c9f95f371
+SHA256: 3c313bd14e03e1501637d231fab7288b29b4893b7a6c3a4a0878d96c2ef67eef
 Section: devel
 Priority: optional
 Description: See https://github.com/aliyun/alibabacloud-oss-cpp-sdk-v2
@@ -374,13 +374,13 @@ Package: plexus-third-parties-aws-s3
 Version: 1.11.939
 Architecture: amd64
 Maintainer: developer@plexus.ai
-Installed-Size: 26453
+Installed-Size: 26430
 Depends: libcurl4-openssl-dev, libssl-dev, zlib1g-dev
 Filename: ./plexus-third-parties-aws-s3_1.11.939_amd64.deb
-Size: 5313920
-MD5sum: 89c9262e80263b4541416accf833c1e9
-SHA1: b1df1aa2d50891c777a06ebceb2d60196a11084b
-SHA256: 0634016c54fad50c82b303db28078dbf8f26abba906838fa42446b4dec54eef4
+Size: 5313344
+MD5sum: 30dfbeb2941d90df02d1fa56f622ed4b
+SHA1: 2129684add5068dbdd3cd727eda271810ae3fda1
+SHA256: 1683a335af75a2ce48bd52ecfe50430d3ef1f57d223a0336c58e19e8084d2405
 Section: devel
 Priority: optional
 Description: See https://github.com/aws/aws-sdk-cpp
@@ -392,25 +392,40 @@ Architecture: amd64
 Maintainer: developer@plexus.ai
 Installed-Size: 3952
 Filename: ./plexus-third-parties-blend2d_0.1.20260330_amd64.deb
-Size: 1404690
-MD5sum: e702c501ec07c81bff4155ea9c6ea492
-SHA1: 9ffb18858e3a980d75cebd1331025ba523e56086
-SHA256: 130a5a4cd8f1936bc41ca007ff3963d4579436c0487cc339e72fba5e76ecef5f
+Size: 1404680
+MD5sum: 5845045eb311aa2589056303b63f5f53
+SHA1: 3b0ecd1791d68e429c3bb3c8d1d80f67543e165f
+SHA256: 104c2aef7034f01f967370aeccfdf0050aa09c41bf97773b0ef8aaedd6899755
 Section: devel
 Priority: optional
 Description: See https://github.com/blend2d/blend2d
  See https://github.com/blend2d/blend2d
 
+Package: plexus-third-parties-cli11
+Version: 2.5.0
+Architecture: amd64
+Maintainer: developer@plexus.ai
+Installed-Size: 509
+Filename: ./plexus-third-parties-cli11_2.5.0_amd64.deb
+Size: 96614
+MD5sum: c1f5a3391ab337310be1d3907c0f6192
+SHA1: 22485e5b0e674622c8abc85f97fa109f8d1b7bfa
+SHA256: 276aa77370b6c43a2addf1e1a26c5a9ff6b52702378229312eaf9b98f2a87fcd
+Section: devel
+Priority: optional
+Description: See https://github.com/CLIUtils/CLI11
+ See https://github.com/CLIUtils/CLI11
+
 Package: plexus-third-parties-clothoids
 Version: 2.0.10
 Architecture: amd64
 Maintainer: developer@plexus.ai
-Installed-Size: 45417
+Installed-Size: 45403
 Filename: ./plexus-third-parties-clothoids_2.0.10_amd64.deb
-Size: 9915230
-MD5sum: 14d16c2007eac875452bd18098d5c799
-SHA1: a3f1c20848995997442fb0acd805b884842e51f0
-SHA256: 8a2d400e5312adc3d0c9a8824f27cdde01cddf0821619357de8c346d49943380
+Size: 9912714
+MD5sum: 8a0bd25c26d10166c2e0db1f6b0a8983
+SHA1: d110dcd75a8370816ce301e3bc3ef4aa18d1b1b8
+SHA256: c3f5e121894162d3e4e13b4c869089d97d18a0bcb9bfde614ec2269f63775a78
 Section: devel
 Priority: optional
 Description: See https://github.com/ebertolazzi/Clothoids
@@ -422,10 +437,10 @@ Architecture: amd64
 Maintainer: developer@plexus.ai
 Installed-Size: 1635
 Filename: ./plexus-third-parties-exprtk_0.0.3_amd64.deb
-Size: 159192
-MD5sum: b3781c992fe097d0bd5b53e85ef676eb
-SHA1: a13fbd0659985e76d8873c63b22682dc1bce3227
-SHA256: f48074727599daf48d3e80c3d8bb8927b69ac213eaf2ba95aec5c61dd23ddeef
+Size: 159190
+MD5sum: 3a1c8d53a003c2ba106a2d412984f3ec
+SHA1: fd6aece052476976e3adc2dab9b943dfe18b4db4
+SHA256: 245f885c2ee191a3cff1caefb87e0ff1fc1e9411982ff5c8476ac4b8e1a3bf9f
 Section: devel
 Priority: optional
 Description: See https://github.com/ArashPartow/exprtk
@@ -437,10 +452,10 @@ Architecture: amd64
 Maintainer: developer@plexus.ai
 Installed-Size: 179
 Filename: ./plexus-third-parties-magic-enum_0.9.7_amd64.deb
-Size: 29672
-MD5sum: f4d0b9aef10685d08aae4517a5f19ff2
-SHA1: ae28a1b214a2763de9025b07963102251da0db1b
-SHA256: b8b7d3f672d16ca4e3c99287cfc3b65c627aa5d3f04f12ca354a4adc1780691e
+Size: 29666
+MD5sum: 075064680dfaf64df37e4cdc995cf342
+SHA1: 3032cf4ab20625ee3d9e91c8e19e3a19866701d4
+SHA256: c1c5376397352cf7b93daadb1b36bca73ed1f2d8f6aab3395b93b12b2d64ef66
 Section: devel
 Priority: optional
 Description: See https://github.com/Neargye/magic_enum
@@ -452,10 +467,10 @@ Architecture: amd64
 Maintainer: developer@plexus.ai
 Installed-Size: 1179
 Filename: ./plexus-third-parties-nanovg_0.1.20260330_amd64.deb
-Size: 338580
-MD5sum: d4111ead8ec285b6e19f88209d132436
-SHA1: 20e9b31aa15b73e5d26be78323493b57d4a24e98
-SHA256: 8a4412d4c22e904d965b9dc6825499983604744841a5574eba2f7b1dc1319a6c
+Size: 338568
+MD5sum: 673fd1ab28cc524d9e40026931fc831b
+SHA1: 50131de65721ac6a79050f1edcee97547f53cf53
+SHA256: 62438b647f07aed33c85674503b137f960bf288a83db5ad99fc7d7f1f3d821ee
 Section: devel
 Priority: optional
 Description: See https://github.com/memononen/nanovg
@@ -467,10 +482,10 @@ Architecture: amd64
 Maintainer: developer@plexus.ai
 Installed-Size: 706
 Filename: ./plexus-third-parties-tomlplusplus_3.4.0_amd64.deb
-Size: 123512
-MD5sum: f6721ca1274664742cce83a387fe9e11
-SHA1: 41a72aa93b0522b72f02f15ef352a608f706b9c2
-SHA256: 926941f316b5cc2aff49a8a0af41cccca5d239fcab11213321408b69a6ac0597
+Size: 123486
+MD5sum: 897c4990fab5900ff0fc531c608103e4
+SHA1: b0b47e795eb826ed02ae06f33f1e8e9c5dbc9716
+SHA256: f22dc9a1adbaade17185ee646c7f24032b31bca4afe289434513ae72e6c70013
 Section: devel
 Priority: optional
 Description: See https://github.com/marzer/tomlplusplus
@@ -483,10 +498,10 @@ Maintainer: developer@plexus.ai
 Installed-Size: 58362
 Depends: libvulkan-dev, glslang-dev
 Filename: ./plexus-third-parties-vsg_1.1.15_amd64.deb
-Size: 6268938
-MD5sum: fa49b0c5cd4250761c248beece02116d
-SHA1: 4db4ea8021b89456016b689b3f11ec7ef569e196
-SHA256: cfd06c042f2f95ed109f660a0c748b0b35800857d44a7d0e22cb66bdd93cc6a1
+Size: 6268882
+MD5sum: 340e8a86f48f1fc5cba2328e545aa294
+SHA1: d1e0eed60ff363c66c8810ca8f4eb0b7ab4ef0af
+SHA256: 7e5f49f77f1713e9112535c3d3e6ec877931e6bd16e4d3a73b1488850e35f422
 Section: devel
 Priority: optional
 Description: See https://github.com/vsg-dev/VulkanSceneGraph
