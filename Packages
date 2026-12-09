@@ -93,6 +93,22 @@ Priority: optional
 Description: Plexus CMake utilities
  Plexus CMake utilities
 
+Package: plexus-cmake-utils
+Version: 1.0.20261210
+Architecture: amd64
+Maintainer: developer@plexus.ai
+Installed-Size: 40
+Depends: cmake (>= 3.22)
+Filename: ./plexus-cmake-utils_1.0.20261210_amd64.deb
+Size: 4126
+MD5sum: f824fcdf75812805f752536d5bd5de18
+SHA1: 9f160cd2225100ef99143f76fee7711b66ad12e8
+SHA256: b436e7f094f8676602d11654b5f4c90573895ce31cce024ffd608e2dcbb9c957
+Section: devel
+Priority: optional
+Description: Plexus CMake utilities
+ Plexus CMake utilities
+
 Package: plexus-common
 Version: 1.0.20260330
 Architecture: amd64
